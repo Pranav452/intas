@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import Image from "next/image"
 import Link from "next/link"
 
+import { PoweredByNeev } from "@/components/powered-by-neev"
 import { LoginForm } from "./login-form"
 
 export const metadata: Metadata = {
@@ -22,6 +23,9 @@ export default async function LoginPage({
           <span className="mx-auto mb-4 flex h-8 w-fit items-center bg-white px-2.5 outline outline-ink/10">
             <Image src="/links-logo.png" alt="LINKS" width={64} height={26} className="h-5 w-auto" priority />
           </span>
+          <div className="mb-4 flex justify-center">
+            <PoweredByNeev />
+          </div>
           <h1 className="font-serif text-2xl font-bold tracking-tight">
             The INTAS <em className="text-stamp">Air Ledger</em>
           </h1>
